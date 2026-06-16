@@ -1,0 +1,6 @@
+{
+  "name": "Agro Nova Foods",
+  "description": "Plataforma de trazabilidad de productos orgánicos y agricultura sostenible.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
